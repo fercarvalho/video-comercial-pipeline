@@ -1,0 +1,10 @@
+{
+  "name": "video-comercial-pipeline",
+  "version": "1.0.0",
+  "description": "Pipeline para transformar um vídeo bruto em comercial finalizado com narração (ElevenLabs) e motion graphics (Remotion), com 7 portões de aprovação humana.",
+  "author": { "name": "Fernando Carvalho", "email": "contato@fercarvalho.com" },
+  "homepage": "https://github.com/fercarvalho/video-comercial-pipeline",
+  "repository": "https://github.com/fercarvalho/video-comercial-pipeline",
+  "license": "MIT",
+  "keywords": ["video", "comercial", "narracao", "elevenlabs", "remotion", "motion-graphics", "tts"]
+}

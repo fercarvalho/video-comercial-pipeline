@@ -1,0 +1,6 @@
+.DS_Store
+*.skill
+node_modules/
+out/
+*.mp4
+*.mp3

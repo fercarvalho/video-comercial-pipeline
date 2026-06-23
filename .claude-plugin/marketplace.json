@@ -1,0 +1,13 @@
+{
+  "name": "video-comercial-pipeline",
+  "owner": { "name": "Fernando Carvalho" },
+  "plugins": [
+    {
+      "name": "video-comercial-pipeline",
+      "source": "./",
+      "description": "Pipeline completo (roteiro → narração → Remotion) com 7 portões de aprovação humana.",
+      "strict": false,
+      "skills": ["./skills/video-comercial-pipeline/SKILL.md"]
+    }
+  ]
+}
